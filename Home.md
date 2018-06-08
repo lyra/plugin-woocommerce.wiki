@@ -1,1 +1,1 @@
-Welcome to the PayZen plugin for WooCommerce wiki!
+Welcome to the WooCommerce PayZen plugin wiki!
